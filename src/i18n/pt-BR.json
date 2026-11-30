@@ -25,7 +25,7 @@
     "wordmarkAria": "sunnysays, voltar ao topo",
     "try": "Experimente",
     "privacy": "Privacidade",
-    "cta": "Conheça o Sunny",
+    "cta": "Adote Sunny",
     "languageLabel": "Idioma",
     "themeLabel": "Aparência"
   },
@@ -38,15 +38,15 @@
   },
   "hero": {
     "title": "Um girassolzinho que diz coisas.",
-    "lede": "Mora na sua barra de menus ou na bandeja do sistema, solta uma frase de vez em quando e sabe a hora de se calar. Invente um dia pra ele aqui embaixo.",
+    "lede": "Mora na sua barra de menus ou na bandeja do sistema, solta uma frase de vez em quando e sabe a hora de se calar. Invente um dia para ele aqui embaixo.",
     "say": "Dizer algo",
     "shh": "Xiu",
     "wake": "Acordar",
-    "clickMe": "Clica em mim!",
-    "voiceLabel": "Voz do Sunny"
+    "clickMe": "Clique em mim!",
+    "voiceLabel": "Voz de Sunny"
   },
   "get": {
-    "title": "Dê ao Sunny um cantinho perto da sua janela."
+    "title": "Dê a Sunny um cantinho perto da sua janela."
   },
   "footer": {
     "privacy": "Privacidade",
@@ -65,7 +65,7 @@
     "metaTitle": "Não encontrada · sunnysays",
     "title": "Aqui não nasce nada.",
     "body": "Esta página não existe. Sunny procurou por toda parte. Bem, por tudo que dá para ver do vaso.",
-    "home": "Voltar para o Sunny"
+    "home": "Voltar para Sunny"
   },
   "runtime": {
     "themeLabels": {
@@ -75,17 +75,17 @@
     },
     "shushed": "(xiu)",
     "rules": {
-      "start": "Toque em qualquer botão aqui embaixo. O Sunny segue as mesmas regras que no seu computador.",
+      "start": "Toque em qualquer botão aqui embaixo. Sunny segue as mesmas regras que no seu computador.",
       "poke": "Aperte quando quiser. No computador, ele também puxa assunto sozinho, mais ou menos uma vez por hora.",
       "polite": "Agora não, por educação.",
       "shushedPoke": "Em silêncio. Toque em Acordar para ouvir de novo.",
-      "shh": "Xiu: por uma hora, até o fim do dia ou até você liberar.",
+      "shh": "Xiu: por uma hora, pelo resto do dia ou até você chamar.",
       "wake": "Acorda e já solta uma frase.",
       "wakeQuiet": "Acordou, mas segue na moita.",
-      "callCut": "Começou uma call, e ele parou no meio da palavra.",
-      "call": "Em call, não dá um pio.",
-      "callOver": "Acabou a call: uma frase baixinha e tudo volta ao normal.",
-      "callOverQuiet": "Acabou a call, mas ele continua quietinho.",
+      "callCut": "Começou uma chamada, e ele parou no meio da palavra.",
+      "call": "Em chamada, não dá um pio.",
+      "callOver": "Acabou a chamada: uma frase baixinha e tudo volta ao normal.",
+      "callOverQuiet": "Acabou a chamada, mas ele continua quietinho.",
       "full": "Tela cheia: ele espera você voltar.",
       "fullOff": "Saiu da tela cheia. E ele não atrapalhou nenhum slide.",
       "away": "Mesa vazia ou tela bloqueada: ele não fala com as paredes.",
@@ -103,12 +103,12 @@
     }
   },
   "desk": {
-    "ariaLabel": "Uma telinha de Mac com o painel do Sunny aberto na barra de menus",
+    "ariaLabel": "Uma telinha de Mac com o painel de Sunny aberto na barra de menus",
     "toggles": "E se…",
-    "call": "Entrar numa call",
+    "call": "Entrar numa chamada",
     "full": "Ativar a tela cheia",
     "away": "Sair de perto",
-    "battery": "A bateria cair pra 8%",
+    "battery": "A bateria cair para 8%",
     "dark": "Ligar o modo escuro",
     "night": "Passar das 2 da manhã",
     "callWindow": "Reunião da equipe",
@@ -117,7 +117,7 @@
   },
   "promise": {
     "title": "Grátis, e não manda nada para ninguém.",
-    "network": "Sem internet",
-    "body": "Tudo é grátis. Virar Apoiador ou deixar uma gorjeta, pela App Store ou pela Microsoft Store, não libera nada: é só um obrigado."
+    "network": "Sem rede",
+    "body": "Tudo é grátis. O Apoiador e as gorjetas passam pela App Store ou pela Microsoft Store, não liberam nada e servem só para agradecer."
   }
 }

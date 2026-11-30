@@ -3,15 +3,15 @@
     "lang": "es"
   },
   "meta": {
-    "title": "sunnysays: un girasol pequeño que vive en tu barra de menús o en la bandeja del sistema",
+    "title": "sunnysays: un pequeño girasol que vive en tu barra de menús o en la bandeja del sistema",
     "description": "Sunny es un girasol en una maceta que vive en tu barra de menús o en la bandeja del sistema y dice algo más o menos una vez por hora. En silencio durante las llamadas. Sin red. Gratis.",
     "url": "https://sunnysays.app/es/",
-    "ogTitle": "sunnysays: un girasol pequeño que habla",
+    "ogTitle": "sunnysays: un pequeño girasol que habla",
     "ogDescription": "Sunny vive en tu barra de menús o en la bandeja del sistema, dice algo de vez en cuando y se calla durante las llamadas. Gratis para Mac y Windows.",
-    "ogImageAlt": "Sunny, un girasol sonriente en una maceta de terracota, junto a un bocadillo de diálogo."
+    "ogImageAlt": "Sunny, un girasol sonriente en una maceta de terracota, junto a un globo de diálogo."
   },
   "og": {
-    "title1": "Un girasol pequeño",
+    "title1": "Un pequeño girasol",
     "title2": "que dice cosas.",
     "subtitle": "Vive en tu barra de menús o en la bandeja del sistema. En silencio durante las llamadas."
   },
@@ -27,17 +27,17 @@
     "privacy": "Privacidad",
     "cta": "Consigue a Sunny",
     "languageLabel": "Idioma",
-    "themeLabel": "Apariencia"
+    "themeLabel": "Aspecto"
   },
   "store": {
     "mac": "Mac App Store",
-    "soon": "Próximamente en la Mac App Store",
-    "windowsSoon": "Próximamente en Microsoft Store",
+    "soon": "Próximamente en el Mac App Store",
     "windows": "Microsoft Store",
+    "windowsSoon": "Próximamente en Microsoft Store",
     "note": "Gratis"
   },
   "hero": {
-    "title": "Un girasol pequeño que dice cosas.",
+    "title": "Un pequeño girasol que dice cosas.",
     "lede": "Vive en tu barra de menús o en la bandeja del sistema, suelta alguna frase de vez en cuando y sabe cuándo callarse. Pasa un día con él aquí abajo.",
     "say": "Decir algo",
     "shh": "Shh",
@@ -64,21 +64,21 @@
   "notFound": {
     "metaTitle": "No encontrada · sunnysays",
     "title": "Aquí no crece nada.",
-    "body": "Esta página no existe. Sunny ha mirado por todas partes. Bueno, por todo lo que alcanza a ver desde la maceta.",
+    "body": "Esta página no existe. Sunny miró por todas partes. Bueno, por todo lo que alcanza a ver desde la maceta.",
     "home": "Volver con Sunny"
   },
   "runtime": {
     "themeLabels": {
-      "system": "Apariencia: la del sistema",
-      "light": "Apariencia: clara",
-      "dark": "Apariencia: oscura"
+      "system": "Aspecto: el del sistema",
+      "light": "Aspecto: claro",
+      "dark": "Aspecto: oscuro"
     },
     "shushed": "(shh)",
     "rules": {
-      "start": "Toca lo que quieras aquí abajo. Sunny sigue las mismas reglas que en tu ordenador.",
-      "poke": "Púlsalo cuando quieras. En tu ordenador también habla por su cuenta, más o menos una vez por hora.",
+      "start": "Toca lo que quieras aquí abajo. Sunny sigue las mismas reglas que en tu Mac o PC.",
+      "poke": "Púlsalo cuando quieras. En tu Mac o PC también habla por su cuenta, más o menos una vez por hora.",
       "polite": "Ahora no: por educación.",
-      "shushedPoke": "Está en silencio. Pulsa Despertar para volver a oírlo.",
+      "shushedPoke": "Está en silencio. Pulsa «Despertar» para volver a oírlo.",
       "shh": "Shh: una hora, el resto del día o hasta que tú digas.",
       "wake": "Se despierta y suelta una frase.",
       "wakeQuiet": "Ya está despierto, pero sigue sin decir nada.",
@@ -88,7 +88,7 @@
       "callOverQuiet": "Se acabó la llamada, pero sigue callado.",
       "full": "Pantalla completa: espera a que vuelvas.",
       "fullOff": "Sales de pantalla completa. No interrumpió ni una diapositiva.",
-      "away": "Escritorio vacío o pantalla bloqueada: no le habla a la pared.",
+      "away": "Si no estás o la pantalla está bloqueada, no le habla a la pared.",
       "back": "Ya estás de vuelta. Una frase y te deja trabajar.",
       "backQuiet": "Ya estás de vuelta, pero sigue callado.",
       "battery": "Se fija en los detalles, como que te queda poca batería.",
@@ -108,7 +108,7 @@
     "call": "Entras en una llamada",
     "full": "Pones pantalla completa",
     "away": "Te vas un rato",
-    "battery": "La batería baja al 8 %",
+    "battery": "La batería baja al 8 %",
     "dark": "Pasas a modo oscuro",
     "night": "Son las 2 de la madrugada",
     "callWindow": "Reunión de equipo",
@@ -118,6 +118,6 @@
   "promise": {
     "title": "Gratis, y no envía nada a nadie.",
     "network": "Sin internet",
-    "body": "Todo es gratis. Hacerte mecenas o dejar una propina, desde la App Store o Microsoft Store, no desbloquea nada: es solo un gracias."
+    "body": "Todo es gratis. Hacerte mecenas o dejar una propina, desde el App Store o Microsoft Store, no desbloquea nada: es solo un gracias."
   }
 }

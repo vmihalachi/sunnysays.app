@@ -4,7 +4,7 @@
   },
   "meta": {
     "title": "sunnysays: eine kleine Sonnenblume in deiner Menüleiste oder im Infobereich",
-    "description": "Sunny ist eine Sonnenblume im Topf, die in deiner Menüleiste oder im Infobereich wohnt und ungefähr einmal pro Stunde etwas sagt. Leise während Anrufen. Kein Netzwerk. Kostenlos.",
+    "description": "Sunny ist eine Sonnenblume im Topf, die in deiner Menüleiste oder im Infobereich wohnt und ungefähr einmal pro Stunde etwas sagt. Still bei Anrufen. Kein Netzwerk. Kostenlos.",
     "url": "https://sunnysays.app/de/",
     "ogTitle": "sunnysays: eine kleine Sonnenblume, die redet",
     "ogDescription": "Sunny wohnt in deiner Menüleiste oder im Infobereich, sagt hin und wieder etwas und ist bei Anrufen still. Kostenlos für Mac und Windows.",
@@ -13,11 +13,11 @@
   "og": {
     "title1": "Eine kleine Sonnenblume,",
     "title2": "die etwas zu sagen hat.",
-    "subtitle": "Wohnt in der Menüleiste oder im Infobereich. Leise bei Anrufen."
+    "subtitle": "Wohnt in der Menüleiste oder im Infobereich. Still bei Anrufen."
   },
   "a11y": {
     "skipLink": "Zum Inhalt springen",
-    "sunny": "Sunny, eine Sonnenblume im Topf. Drück drauf, um einen Spruch zu hören."
+    "sunny": "Sunny, eine Sonnenblume im Topf. Drück drauf, um einen Satz zu hören."
   },
   "nav": {
     "ariaLabel": "Hauptnavigation",
@@ -64,7 +64,7 @@
   "notFound": {
     "metaTitle": "Nicht gefunden · sunnysays",
     "title": "Hier wächst nichts.",
-    "body": "Diese Seite gibt es nicht. Sunny hat überall nachgesehen. Na ja, überall, was es vom Topf aus sehen kann.",
+    "body": "Diese Seite gibt es nicht. Sunny hat überall nachgesehen. Na ja, überall, wohin der Blick vom Topf aus reicht.",
     "home": "Zurück zu Sunny"
   },
   "runtime": {
@@ -79,45 +79,45 @@
       "poke": "Drück, so oft du willst. Auf deinem Computer meldet sich Sunny auch von selbst, ungefähr einmal pro Stunde.",
       "polite": "Gerade nicht: Sunny hält sich höflich zurück.",
       "shushedPoke": "Gerade auf Psst. Mit „Aufwecken“ meldet sich Sunny wieder.",
-      "shh": "Psst: eine Stunde, den restlichen Tag oder bis auf Weiteres.",
-      "wake": "Sunny wacht auf, mit genau einem Spruch.",
+      "shh": "Psst: für eine Stunde, für heute oder bis auf Weiteres.",
+      "wake": "Sunny wacht auf und sagt genau einen Satz.",
       "wakeQuiet": "Wach, aber noch mucksmäuschenstill.",
-      "callCut": "Ein Call beginnt, und Sunny verstummt mitten im Wort.",
-      "call": "Im Call kein Mucks.",
-      "callOver": "Call vorbei: ein leiser Spruch, dann alles wie immer.",
-      "callOverQuiet": "Call vorbei. Sunny bleibt trotzdem still.",
+      "callCut": "Ein Anruf beginnt, und Sunny verstummt mitten im Wort.",
+      "call": "Im Anruf kein Mucks.",
+      "callOver": "Anruf vorbei: ein leiser Satz, dann alles wie immer.",
+      "callOverQuiet": "Anruf vorbei. Sunny bleibt trotzdem still.",
       "full": "Vollbild: Sunny wartet, bis du wieder da bist.",
       "fullOff": "Vollbild aus. Sunny ist deinen Folien nie ins Wort gefallen.",
       "away": "Platz leer oder Bildschirm gesperrt: Sunny redet nicht gegen die Wand.",
-      "back": "Da bist du ja wieder. Ein Spruch, dann lässt Sunny dich in Ruhe arbeiten.",
+      "back": "Da bist du ja wieder. Ein Satz, dann lässt Sunny dich in Ruhe arbeiten.",
       "backQuiet": "Da bist du ja wieder. Sunny bleibt aber still.",
       "battery": "Sunny merkt auch Kleinigkeiten, zum Beispiel einen fast leeren Akku.",
-      "batteryQuiet": "Akku fast leer: Sunny hat’s gemerkt, sagt aber nichts.",
+      "batteryQuiet": "Akku fast leer: Sunny hat es gemerkt, sagt aber nichts.",
       "batteryOff": "Wieder am Strom.",
       "dark": "Dunkelmodus: Auch das merkt Sunny.",
       "darkQuiet": "Dunkelmodus. Still und leise notiert.",
       "darkOff": "Wieder hell.",
-      "night": "Spät in der Nacht sagt Sunny das, ganz sanft. Die Sprechzeiten legst du fest.",
+      "night": "Spät in der Nacht sagt Sunny das, ganz sanft. Die aktiven Zeiten legst du fest.",
       "nightQuiet": "Es ist spät. Sunny schweigt.",
-      "nightOff": "Schon wieder Morgen."
+      "nightOff": "Wieder Morgen."
     }
   },
   "desk": {
     "ariaLabel": "Ein kleiner Mac-Bildschirm, auf dem Sunnys Fenster aus der Menüleiste offen ist",
     "toggles": "Stell Sunny auf die Probe",
-    "call": "Ab in den Call",
+    "call": "Im Anruf",
     "full": "Vollbild an",
     "away": "Kurz weg",
-    "battery": "Akku bei 8%",
+    "battery": "Akku bei 8 %",
     "dark": "Dunkelmodus",
     "night": "2 Uhr nachts",
-    "callWindow": "Team-Call",
+    "callWindow": "Team-Meeting",
     "presenting": "Präsentation · Vollbild",
     "locked": "Gesperrt"
   },
   "promise": {
-    "title": "Gratis, und es telefoniert nie nach Hause.",
+    "title": "Kostenlos, und Sunny telefoniert nie nach Hause.",
     "network": "Kein Netzwerk",
-    "body": "Alles ist gratis. Ob du Supporter wirst oder Trinkgeld gibst: Das läuft über den App Store oder den Microsoft Store, schaltet nichts frei und ist einfach ein Dankeschön."
+    "body": "Alles ist kostenlos. Ob du Unterstützer wirst oder Trinkgeld gibst: Das läuft über den App Store oder den Microsoft Store, schaltet nichts frei und ist einfach ein Dankeschön."
   }
 }

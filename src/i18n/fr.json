@@ -3,11 +3,11 @@
     "lang": "fr"
   },
   "meta": {
-    "title": "sunnysays : un petit tournesol qui vit dans votre barre des menus ou votre zone de notification",
-    "description": "Sunny est un tournesol en pot qui vit dans votre barre des menus ou votre zone de notification et dit quelque chose environ une fois par heure. Silencieux pendant les appels. Aucun réseau. Gratuit.",
+    "title": "sunnysays : un petit tournesol qui vit dans ta barre des menus ou ta zone de notification",
+    "description": "Sunny est un tournesol en pot qui vit dans ta barre des menus ou ta zone de notification et dit quelque chose environ une fois par heure. Silencieux pendant les appels. Aucun réseau. Gratuit.",
     "url": "https://sunnysays.app/fr/",
-    "ogTitle": "sunnysays : un petit tournesol qui parle",
-    "ogDescription": "Sunny vit dans votre barre des menus ou votre zone de notification, dit un mot de temps en temps et se tait pendant les appels. Gratuit sur Mac et Windows.",
+    "ogTitle": "sunnysays : un petit tournesol qui parle",
+    "ogDescription": "Sunny vit dans ta barre des menus ou ta zone de notification, dit un mot de temps en temps et se tait pendant les appels. Gratuit sur Mac et Windows.",
     "ogImageAlt": "Sunny, un tournesol souriant dans un pot en terre cuite, à côté d'une bulle de dialogue."
   },
   "og": {
@@ -17,7 +17,7 @@
   },
   "a11y": {
     "skipLink": "Aller au contenu",
-    "sunny": "Sunny, un tournesol en pot. Appuyez dessus pour entendre une phrase."
+    "sunny": "Sunny, un tournesol en pot. Appuie dessus pour entendre une phrase."
   },
   "nav": {
     "ariaLabel": "Principal",
@@ -42,11 +42,11 @@
     "say": "Dis quelque chose",
     "shh": "Chut",
     "wake": "Réveille-toi",
-    "clickMe": "Cliquez-moi !",
+    "clickMe": "Clique sur moi !",
     "voiceLabel": "Voix de Sunny"
   },
   "get": {
-    "title": "Offrez à Sunny une place près de votre fenêtre."
+    "title": "Offre à Sunny une place près de ta fenêtre."
   },
   "footer": {
     "privacy": "Confidentialité",
@@ -69,16 +69,16 @@
   },
   "runtime": {
     "themeLabels": {
-      "system": "Apparence : suivre le système",
-      "light": "Apparence : clair",
-      "dark": "Apparence : sombre"
+      "system": "Apparence : suivre le système",
+      "light": "Apparence : clair",
+      "dark": "Apparence : sombre"
     },
     "shushed": "(chut)",
     "rules": {
       "start": "Appuie où tu veux ci-dessous. Sunny suit les mêmes règles que sur ton ordinateur.",
       "poke": "Appuie quand tu veux. Sur ton ordinateur, il parle aussi tout seul, environ une fois par heure.",
       "polite": "Pas maintenant : il sait se tenir.",
-      "shushedPoke": "Il fait silence. Appuie sur Réveille-toi pour l'entendre de nouveau.",
+      "shushedPoke": "Il fait silence. Appuie sur « Réveille-toi » pour l'entendre de nouveau.",
       "shh": "Chut : pour une heure, le reste de la journée ou jusqu'à nouvel ordre.",
       "wake": "Il se réveille et lâche une petite phrase.",
       "wakeQuiet": "Le voilà réveillé, mais il reste discret.",
@@ -108,7 +108,7 @@
     "call": "Tu prends un appel",
     "full": "Tu passes en plein écran",
     "away": "Tu t'éclipses",
-    "battery": "La batterie tombe à 8 %",
+    "battery": "La batterie tombe à 8 %",
     "dark": "Tu bascules en mode sombre",
     "night": "Il est 2 h du matin",
     "callWindow": "Réunion d'équipe",
@@ -118,6 +118,6 @@
   "promise": {
     "title": "Gratuit, et il n'envoie rien à personne.",
     "network": "Pas de réseau",
-    "body": "Tout est gratuit. Devenir Supporter ou laisser un pourboire, via l'App Store ou le Microsoft Store, ne débloque rien : c'est juste un merci."
+    "body": "Tout est gratuit. Devenir Soutien ou laisser un pourboire, via l'App Store ou le Microsoft Store, ne débloque rien : c'est juste un merci."
   }
 }

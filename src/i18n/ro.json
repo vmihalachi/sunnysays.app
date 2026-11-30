@@ -4,20 +4,20 @@
   },
   "meta": {
     "title": "sunnysays: o floare-a-soarelui mică ce locuiește în bara de meniu sau în zona de notificare",
-    "description": "Sunny e o floare-a-soarelui într-un ghiveci, care locuiește în bara de meniu sau în zona de notificare și spune câte ceva cam o dată pe oră. Tace în timpul apelurilor. Fără rețea. Gratuită.",
+    "description": "Sunny e o floare-a-soarelui într-un ghiveci, care locuiește în bara de meniu sau în zona de notificare și spune câte ceva cam o dată pe oră. Tace în timpul apelurilor. Fără rețea. Gratuit.",
     "url": "https://sunnysays.app/ro/",
     "ogTitle": "sunnysays: o floare-a-soarelui mică ce vorbește",
-    "ogDescription": "Sunny locuiește în bara de meniu sau în zona de notificare, spune câte ceva din când în când și tace în timpul apelurilor. Gratuită pentru Mac și Windows.",
+    "ogDescription": "Sunny locuiește în bara de meniu sau în zona de notificare, spune câte ceva din când în când și tace în timpul apelurilor. Gratuit pentru Mac și Windows.",
     "ogImageAlt": "Sunny, o floare-a-soarelui zâmbitoare într-un ghiveci de teracotă, lângă un balon de vorbire."
   },
   "og": {
     "title1": "O floare-a-soarelui mică",
-    "title2": "care spune lucruri.",
+    "title2": "care mai zice câte ceva.",
     "subtitle": "Locuiește în bara de meniu sau în zona de notificare. Tace în timpul apelurilor."
   },
   "a11y": {
     "skipLink": "Sari la conținut",
-    "sunny": "Sunny, o floare-a-soarelui într-un ghiveci. Apasă pe ea ca să auzi o replică."
+    "sunny": "Sunny, o floare-a-soarelui într-un ghiveci. Apasă pe Sunny ca să auzi o replică."
   },
   "nav": {
     "ariaLabel": "Principal",
@@ -37,12 +37,12 @@
     "note": "Gratuit"
   },
   "hero": {
-    "title": "O floare-a-⁠soarelui mică ce spune lucruri.",
+    "title": "O floare-a-⁠soarelui mică ce mai zice câte ceva.",
     "lede": "Stă în bara de meniu sau în zona de notificare, mai zice câte ceva din când în când și știe când să tacă. Pune-l la încercare mai jos.",
     "say": "Spune ceva",
     "shh": "Șșt",
     "wake": "Trezește-te",
-    "clickMe": "Apasă-mă!",
+    "clickMe": "Apasă pe mine!",
     "voiceLabel": "Vocea lui Sunny"
   },
   "get": {
@@ -62,9 +62,9 @@
     "builtOn": "Făcut cu Laching"
   },
   "notFound": {
-    "metaTitle": "Negăsit · sunnysays",
+    "metaTitle": "Pagină negăsită · sunnysays",
     "title": "Aici nu crește nimic.",
-    "body": "Pagina asta nu există. Sunny a căutat peste tot. Ei bine, peste tot unde vede din ghiveci.",
+    "body": "Pagina asta nu există. Sunny a căutat peste tot. Mă rog, peste tot unde vede din ghiveci.",
     "home": "Înapoi la Sunny"
   },
   "runtime": {
@@ -79,7 +79,7 @@
       "poke": "Apasă oricând. Pe computer vorbește și singur, cam o dată pe oră.",
       "polite": "Nu acum: n-ar fi frumos.",
       "shushedPoke": "Tace mâlc. Apasă Trezește-te ca să-l auzi din nou.",
-      "shh": "Șșt: pentru o oră, pentru azi sau până zici tu.",
+      "shh": "Șșt: timp de o oră, tot restul zilei sau până spui tu.",
       "wake": "Se trezește și zice o vorbă.",
       "wakeQuiet": "S-a trezit, dar tot tace.",
       "callCut": "A început un apel: s-a oprit la jumătatea vorbei.",
@@ -87,7 +87,7 @@
       "callOver": "Gata apelul: o vorbă spusă încet, apoi totul ca înainte.",
       "callOverQuiet": "Gata apelul. Dar tot tace.",
       "full": "Ecran complet: așteaptă să revii.",
-      "fullOff": "Gata cu ecranul complet. N-a vorbit nicio clipă peste slide-⁠uri.",
+      "fullOff": "Gata cu ecranul complet. N-a vorbit nicio clipă peste prezentarea ta.",
       "away": "Birou gol sau ecran blocat: nu vorbește cu pereții.",
       "back": "Bine ai revenit. O vorbă și te lasă să lucrezi.",
       "backQuiet": "Bine ai revenit, dar tot tace.",
@@ -108,7 +108,7 @@
     "call": "Intri într-⁠un apel",
     "full": "Treci pe ecran complet",
     "away": "Pleci de la birou",
-    "battery": "Bateria e la 8%",
+    "battery": "Bateria e la 8 %",
     "dark": "Activezi modul întunecat",
     "night": "E 2 noaptea",
     "callWindow": "Ședință cu echipa",
