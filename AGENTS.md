@@ -9,9 +9,14 @@ cover this page). Commit and push here first, then commit the new submodule poin
 - `app-data/` is a snapshot of Sunny's lines and their recordings, written by a build inside the app repository
   (`app-data.ts`); a standalone build (CI here) reads it. Never edit it by hand.
 - No third-party scripts, fonts or requests: the CSP in the generated `_headers` has `connect-src 'none'`.
-- Before pushing: `vp check && vp build && npx laching-landing check`. The check fails on a dead link, one-way
-  hreflang, a page missing in a language, or a legal page that never names a store or platform in
-  `vite.config.ts` (`stores`, `platforms`). `deploy.yml` runs all three, then deploys `main` to Cloudflare.
+- Before pushing: `vp run check`, which is `vp check && vp build && npx laching-landing check && node
+  scripts/site-check.mjs`. The Laching check fails on a dead link, one-way hreflang, a page missing in a language,
+  or a legal page that never names a store or platform in `vite.config.ts` (`stores`, `platforms`). `deploy.yml`
+  runs all four, then deploys `main` to Cloudflare.
+- `scripts/site-check.mjs` (a byte-for-byte copy of agent-setup's: never edit it here) reads `dist/` and fails on a
+  range-syntax media query, text that can render under 16px (14px inside a drawing) and the template look (eyebrow
+  labels, a bar on one side of a card, decorative capitals or tracking, Inter first, blinking dots, an italic word
+  in a heading). An exception goes in `site-check.json`, next to `package.json`, with a `why`.
 
 <!--VITE PLUS START-->
 

@@ -18,3 +18,6 @@ pnpm-debug.log*
 *.sw?
 # Wrangler local state
 .wrangler/
+
+# Agent worktrees (a formatter reads this file, not the per-user ignore file)
+.claude/worktrees/

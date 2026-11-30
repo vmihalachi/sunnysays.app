@@ -1,0 +1,23 @@
+{
+  "drawings": [
+    {
+      "selector": "^\\.menubar$",
+      "why": "The menu bar and its clock in the little desktop, the picture of a Mac screen in the hero (.screen): the app repository's DESIGN.md, Type, gives text drawn inside the little desktop a floor of 14px. It renders at 14px at 320, 390 and 1440 wide (Chromium, computed font-size with no scaling ancestor, measured 2026-11-30)."
+    },
+    {
+      "selector": "^\\.call-bar$",
+      "why": "The title of the call window drawn on the little desktop (.screen .call-window): the app repository's DESIGN.md, Type, gives text drawn inside the little desktop a floor of 14px. It renders at 14px at 320, 390 and 1440 wide (Chromium, computed font-size with no scaling ancestor, measured 2026-11-30)."
+    },
+    {
+      "selector": "^\\.fullscreen p,\\.lock p$",
+      "why": "The full-screen and lock captions drawn over the little desktop (.screen .fullscreen, .screen .lock): the app repository's DESIGN.md, Type, gives text drawn inside the little desktop a floor of 14px. It renders at 14px at 320, 390 and 1440 wide (Chromium, computed font-size with no scaling ancestor, measured 2026-11-30)."
+    }
+  ],
+  "allow": [
+    {
+      "rule": "blink",
+      "selector": "^\\.stage\\[data-mood=talking\\] \\.s-petals$",
+      "why": "Sunny's petals bounce while a line plays (the pulse keyframes scale them to 1.03, opacity untouched): the talking mood in the app repository's DESIGN.md, The character and Motion (petals bounce 2-3 %). The character moving, not a status dot."
+    }
+  ]
+}
