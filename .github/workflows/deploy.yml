@@ -35,6 +35,10 @@ jobs:
       # home page with no contact link, a legal page that never names a store or platform (laching-landing
       # check, offline against dist/): any problem stops the deploy.
       - run: npx laching-landing check
+      # The rules every one of the owner's sites keeps, read from dist/ (scripts/site-check.mjs): media queries
+      # Safari 15 understands, no text under 16px (14px inside a drawing), no template look. An exception lives
+      # in site-check.json with its reason. A finding fails the job before the deploy.
+      - run: npm run site-check
       - name: Deploy
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         env:

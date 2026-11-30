@@ -319,7 +319,8 @@ const landing = companionLanding({
 
 export default defineConfig({
   ...landing,
-  fmt: {},
+  // The site check is a byte-for-byte copy of agent-setup's site-check.mjs, so the formatter leaves it as it is.
+  fmt: { ignorePatterns: ["scripts/site-check.mjs"] },
   lint: {
     jsPlugins: [{ name: "vite-plus", specifier: "vite-plus/oxlint-plugin" }],
     rules: { "vite-plus/prefer-vite-plus-imports": "error" },
