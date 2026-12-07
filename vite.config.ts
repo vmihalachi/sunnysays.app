@@ -8,7 +8,7 @@ import {
   scriptJson,
   type CompanionLandingOptions,
 } from "@laching/landing";
-import { defineConfig } from "vite-plus";
+import { configDefaults, defineConfig } from "vite-plus";
 import { appData } from "./app-data";
 import { pokeLines } from "./poke-lines";
 import { createVoices } from "./voice";
@@ -300,6 +300,9 @@ export default defineConfig({
   ...landing,
   // The site check is a byte-for-byte copy of agent-setup's site-check.mjs, so the formatter leaves it as it is.
   fmt: { ignorePatterns: ["scripts/site-check.mjs"] },
+  // Agent worktrees of other branches live under .claude/worktrees/, each with its own *.test.ts: this checkout's
+  // `vp test run` runs only its own tests.
+  test: { exclude: [...configDefaults.exclude, ".claude/**"] },
   lint: {
     jsPlugins: [{ name: "vite-plus", specifier: "vite-plus/oxlint-plugin" }],
     rules: { "vite-plus/prefer-vite-plus-imports": "error" },
