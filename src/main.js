@@ -8,6 +8,8 @@ const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 // THEME: system → light → dark → system
 const themeToggle = document.querySelector(".theme-toggle");
 const themeModes = ["system", "light", "dark"];
+// The browser bar's colour (--paper in style.css); each theme-color meta names its own scheme in `media`.
+const themeColors = { light: "#FFF8E7", dark: "#1F1A14" };
 
 function storedTheme() {
   try {
@@ -21,6 +23,10 @@ function storedTheme() {
 function applyTheme(mode) {
   if (mode === "system") delete document.documentElement.dataset.theme;
   else document.documentElement.dataset.theme = mode;
+  document.querySelectorAll('meta[name="theme-color"]').forEach((meta) => {
+    const scheme = meta.media.includes("dark") ? "dark" : "light";
+    meta.content = themeColors[mode === "system" ? scheme : mode];
+  });
   try {
     if (mode === "system") localStorage.removeItem("theme");
     else localStorage.setItem("theme", mode);
