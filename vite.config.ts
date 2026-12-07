@@ -10,6 +10,7 @@ import {
 } from "@laching/landing";
 import { defineConfig } from "vite-plus";
 import { appData } from "./app-data";
+import { pokeLines } from "./poke-lines";
 import { createVoices } from "./voice";
 import {
   defaultLanguageCode,
@@ -125,28 +126,6 @@ function renderVoiceSwitch(language: Language, label: string) {
  * late at night.
  */
 const sceneLines = ["back-chair", "battery-light", "dark-glow", "night-stars"];
-
-/** The lines the hero's Sunny says when poked, in the order it cycles through them (shuffled at runtime). */
-const pokeLines = [
-  "poke-here",
-  "poke-petals",
-  "poke-pressed",
-  "poke-always",
-  "poke-yours",
-  "general-believe",
-  "general-photosynthesis",
-  "general-bee",
-  "general-roots",
-  "general-fluffle",
-  "general-clouds",
-  "general-still-yellow",
-  "general-printer",
-  "general-tuesdays",
-  "general-good-day",
-  "night-stars",
-  "morning-coffee",
-  "afternoon-peak",
-];
 
 /** The lines Sunny says on the page besides the poke and scene lines. */
 const otherLines = ["shh-good", "call-still", "general-hi"];
