@@ -49,6 +49,7 @@
     "title": "Gib Sunny einen Platz am Fenster."
   },
   "footer": {
+    "navLabel": "Fußzeile",
     "privacy": "Datenschutz",
     "terms": "Nutzungsbedingungen",
     "contact": "Kontakt",
