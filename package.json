@@ -7,7 +7,7 @@
     "build": "vp build",
     "preview": "vp preview",
     "site-check": "node scripts/site-check.mjs",
-    "check": "vp check && vp build && npx laching-landing check && node scripts/site-check.mjs"
+    "check": "vp check && vp test run && vp build && npx laching-landing check && node scripts/site-check.mjs"
   },
   "devDependencies": {
     "@laching/landing": "0.25.4",
