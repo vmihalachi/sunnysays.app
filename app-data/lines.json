@@ -134,33 +134,6 @@
     "pt-BR": "Decidi que hoje é um bom dia. Sem motivo.",
     "ro": "Am hotărât că azi e o zi bună. Fără motiv."
   },
-  "phrase.night-stars": {
-    "de": "Sterne sind Sonnen, die lange aufgeblieben sind.",
-    "en": "Stars are suns that stayed up late.",
-    "es": "Las estrellas son soles que trasnocharon.",
-    "fr": "Les étoiles sont des soleils couche-tard.",
-    "it": "Le stelle sono soli che hanno fatto le ore piccole.",
-    "pt-BR": "Estrelas são sóis que ficaram acordados até tarde.",
-    "ro": "Stelele sunt sori care au rămas treji până târziu."
-  },
-  "phrase.morning-coffee": {
-    "de": "Kaffee riecht nach Sonnenaufgang, hat man mir gesagt.",
-    "en": "Coffee smells like a sunrise, I'm told.",
-    "es": "Dicen que el café huele a amanecer.",
-    "fr": "Le café sent le lever du soleil, paraît-il.",
-    "it": "Il caffè profuma di alba, a quanto dicono.",
-    "pt-BR": "Dizem que o café tem cheiro de nascer do sol.",
-    "ro": "Cafeaua miroase a răsărit, așa am auzit."
-  },
-  "phrase.afternoon-peak": {
-    "de": "Ich bin gerade maximal gelb.",
-    "en": "I'm at peak yellow right now.",
-    "es": "Ahora mismo, mi amarillo está en su punto.",
-    "fr": "Là, je suis au top de mon jaune.",
-    "it": "Sono al massimo del giallo, adesso.",
-    "pt-BR": "Estou no auge do amarelo agora.",
-    "ro": "Acum am galbenul la maximum."
-  },
   "phrase.back-chair": {
     "de": "Oh, du bist wieder da! Ich hab deinen Stuhl warm gehalten. In Gedanken.",
     "en": "Oh, you're back! I kept your chair warm. Mentally.",
@@ -187,6 +160,15 @@
     "it": "Modalità scura! Brillo un pochino per te.",
     "pt-BR": "Modo escuro! Vou brilhar um pouquinho para você.",
     "ro": "Mod întunecat! Strălucesc puțin pentru tine."
+  },
+  "phrase.night-stars": {
+    "de": "Sterne sind Sonnen, die lange aufgeblieben sind.",
+    "en": "Stars are suns that stayed up late.",
+    "es": "Las estrellas son soles que trasnocharon.",
+    "fr": "Les étoiles sont des soleils couche-tard.",
+    "it": "Le stelle sono soli che hanno fatto le ore piccole.",
+    "pt-BR": "Estrelas são sóis que ficaram acordados até tarde.",
+    "ro": "Stelele sunt sori care au rămas treji până târziu."
   },
   "phrase.shh-good": {
     "de": "Da bin ich wieder. Ich war ganz brav.",

@@ -97,24 +97,6 @@
               "renderHash": "ceb96e739853212c125a9fe673d77343b8c7ee636197bedae7e6c2e14f6ab1b4",
               "textHash": "15c96235558834ca429e114b909d550d83983c607a6c6dc178892068b51b83b5"
             },
-            "night-stars": {
-              "duration": 3.089,
-              "mouth": "013312111311231110010102011111010000000",
-              "renderHash": "8ef223f3e23fcf784981e60b0c36159fee77ee9bf5558c387f36a3b5cf423692",
-              "textHash": "6c831a66eda1590da11cbdd58839a236a47c838bbc7624f23958254034aee554"
-            },
-            "morning-coffee": {
-              "duration": 2.94,
-              "mouth": "2213032023133123110100002031111001100",
-              "renderHash": "9e69199cdbabbd5f2b16adf267fb7abb4eba480fabcd39a651ecad69f168ac89",
-              "textHash": "39f6217ea2dd3da53c3bb1884dc9f3eec32c742adb6fc468b9a982a9d989256f"
-            },
-            "afternoon-peak": {
-              "duration": 2.663,
-              "mouth": "0122322210121210120000000110000000",
-              "renderHash": "2e845c2314071cb4942c8bd4d276292fbfc997b4eb7c7ca83acf3f4e3392edc0",
-              "textHash": "acc746ec17a98796bedfd613a1f6268ac4b9571ecec1b73e4760880bfcf64371"
-            },
             "back-chair": {
               "duration": 4.622,
               "mouth": "1210002300100000000013121011111100000000000021011011000000",
@@ -132,6 +114,12 @@
               "mouth": "1223112100311000000000111100000100000000",
               "renderHash": "a6e533ee4472cd253f38284c75cc1abcb9520c08aca0f1aa8914bd86d13ffe06",
               "textHash": "aa03ec2637f29275205b7ca014daa863c76eadf9df12ab561629970645c92f9e"
+            },
+            "night-stars": {
+              "duration": 3.089,
+              "mouth": "013312111311231110010102011111010000000",
+              "renderHash": "8ef223f3e23fcf784981e60b0c36159fee77ee9bf5558c387f36a3b5cf423692",
+              "textHash": "6c831a66eda1590da11cbdd58839a236a47c838bbc7624f23958254034aee554"
             },
             "shh-good": {
               "duration": 3.355,
@@ -246,24 +234,6 @@
               "renderHash": "b1998e868da13cbf89eb183b5e898e631b5f84d3cbff0dd6f69197b694cad48b",
               "textHash": "15c96235558834ca429e114b909d550d83983c607a6c6dc178892068b51b83b5"
             },
-            "night-stars": {
-              "duration": 2.996,
-              "mouth": "01331211122223322021212121213131001000",
-              "renderHash": "5f4197d27087fd01d9c166f04873f9b8db13a85a44559fd20f8ab4eea1f9e476",
-              "textHash": "6c831a66eda1590da11cbdd58839a236a47c838bbc7624f23958254034aee554"
-            },
-            "morning-coffee": {
-              "duration": 2.773,
-              "mouth": "23030230221231332110001022011101100",
-              "renderHash": "db1c2d497d8fc386c1f0c01879a444d8291d20ff9fee6d45a250ee75292112b1",
-              "textHash": "39f6217ea2dd3da53c3bb1884dc9f3eec32c742adb6fc468b9a982a9d989256f"
-            },
-            "afternoon-peak": {
-              "duration": 2.478,
-              "mouth": "0123322300222312320000001000000",
-              "renderHash": "cf56f9c85c5ee5f9cb33d603f22c5ad555ca50d1b7f5052035785bea9a9ea382",
-              "textHash": "acc746ec17a98796bedfd613a1f6268ac4b9571ecec1b73e4760880bfcf64371"
-            },
             "back-chair": {
               "duration": 4.083,
               "mouth": "1320002101000000002021021212101000000000101101110000",
@@ -281,6 +251,12 @@
               "mouth": "0213113102211000000121111020121100000",
               "renderHash": "da961281b946c02547478efec8201a9223befe2f7380377921086bb1a41f3708",
               "textHash": "aa03ec2637f29275205b7ca014daa863c76eadf9df12ab561629970645c92f9e"
+            },
+            "night-stars": {
+              "duration": 2.996,
+              "mouth": "01331211122223322021212121213131001000",
+              "renderHash": "5f4197d27087fd01d9c166f04873f9b8db13a85a44559fd20f8ab4eea1f9e476",
+              "textHash": "6c831a66eda1590da11cbdd58839a236a47c838bbc7624f23958254034aee554"
             },
             "shh-good": {
               "duration": 3.012,
