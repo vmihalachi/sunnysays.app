@@ -10,7 +10,7 @@
     "check": "vp check && vp test run && vp build && npx laching-landing check && node scripts/site-check.mjs"
   },
   "devDependencies": {
-    "@laching/landing": "0.25.4",
+    "@laching/landing": "0.26.0",
     "@resvg/resvg-js": "^2.6.2",
     "@types/node": "^26.6.5",
     "vite": "npm:@voidzero-dev/vite-plus-core@8.4.0",
