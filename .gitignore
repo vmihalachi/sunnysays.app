@@ -20,4 +20,3 @@ pnpm-debug.log*
 .wrangler/
 
 # Agent worktrees (a formatter reads this file, not the per-user ignore file)
-.claude/worktrees/
