@@ -14,6 +14,6 @@ concurrency:
 
 jobs:
   landing:
-    uses: vmihalachi/laching/.github/workflows/landing-deploy.yml@a2b628aa638790c465f6823d2e9ed2b416e59409
+    uses: vmihalachi/laching/.github/workflows/landing-deploy.yml@v0.27.0
     secrets:
       CLOUDFLARE_API_TOKEN: ${{ github.event_name != 'pull_request' && secrets.CLOUDFLARE_API_TOKEN || '' }}

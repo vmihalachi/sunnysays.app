@@ -5,6 +5,7 @@ import {
   escapeAttr,
   escapeHtml,
   scriptJson,
+  storeButton,
   type CompanionLandingOptions,
 } from "@laching/landing";
 import { defineConfig } from "vite-plus";
@@ -155,10 +156,7 @@ const microsoftStoreUrl: string | null = null;
 
 /** One store's button: a link once there's a listing, a dashed "coming soon" before. */
 function storeLink(store: string, url: string | null, label: string, soon: string, big: boolean) {
-  const size = big ? " button-big" : "";
-  return url
-    ? `<a class="button${size}" data-store="${store}" href="${escapeAttr(url)}"><span>${escapeHtml(label)}</span></a>`
-    : `<span class="button button-soon${size}" data-store="${store}"><span>${escapeHtml(soon)}</span></span>`;
+  return storeButton({ store, url, label, soon, big });
 }
 
 /** Both stores' buttons; `main.js` puts the visitor's own first. */
