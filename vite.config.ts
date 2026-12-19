@@ -1,7 +1,6 @@
 import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import {
-  appleIcon,
   companionLanding,
   escapeAttr,
   escapeHtml,
@@ -154,28 +153,18 @@ const appStoreUrl: string | null = null;
 /** The Microsoft Store listing (`https://apps.microsoft.com/detail/<product ID>` from Partner Center), the same way. */
 const microsoftStoreUrl: string | null = null;
 
-const windowsIcon =
-  '<svg class="store-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><g fill="currentColor"><rect x="1" y="1" width="10.5" height="10.5"/><rect x="12.5" y="1" width="10.5" height="10.5"/><rect x="1" y="12.5" width="10.5" height="10.5"/><rect x="12.5" y="12.5" width="10.5" height="10.5"/></g></svg>';
-
 /** One store's button: a link once there's a listing, a dashed "coming soon" before. */
-function storeLink(
-  store: string,
-  url: string | null,
-  icon: string,
-  label: string,
-  soon: string,
-  big: boolean,
-) {
+function storeLink(store: string, url: string | null, label: string, soon: string, big: boolean) {
   const size = big ? " button-big" : "";
   return url
-    ? `<a class="button${size}" data-store="${store}" href="${escapeAttr(url)}">${icon}<span>${escapeHtml(label)}</span></a>`
-    : `<span class="button button-soon${size}" data-store="${store}">${icon}<span>${escapeHtml(soon)}</span></span>`;
+    ? `<a class="button${size}" data-store="${store}" href="${escapeAttr(url)}"><span>${escapeHtml(label)}</span></a>`
+    : `<span class="button button-soon${size}" data-store="${store}"><span>${escapeHtml(soon)}</span></span>`;
 }
 
 /** Both stores' buttons; `main.js` puts the visitor's own first. */
 function storeButtons(locale: any, big: boolean) {
   const { store } = locale;
-  return `<div class="store-buttons">${storeLink("mac", appStoreUrl, appleIcon, store.mac, store.soon, big)}${storeLink("windows", microsoftStoreUrl, windowsIcon, store.windows, store.windowsSoon, big)}</div>`;
+  return `<div class="store-buttons">${storeLink("mac", appStoreUrl, store.mac, store.soon, big)}${storeLink("windows", microsoftStoreUrl, store.windows, store.windowsSoon, big)}</div>`;
 }
 
 // The footer's `{{moreFrom}}`: the same three apps go in each of their landings, and Laching leaves out the one

@@ -366,11 +366,6 @@ a {
   transform: none;
   box-shadow: none;
 }
-.store-icon {
-  width: 22px;
-  height: 22px;
-  flex: none;
-}
 .store-buttons {
   display: flex;
   flex-wrap: wrap;
