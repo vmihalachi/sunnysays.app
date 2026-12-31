@@ -2,6 +2,7 @@ import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import {
   companionLanding,
+  createVoices,
   escapeAttr,
   escapeHtml,
   scriptJson,
@@ -11,7 +12,6 @@ import {
 import { defineConfig } from "vite-plus";
 import { appData } from "./app-data";
 import { pokeLines } from "./poke-lines";
-import { createVoices } from "./voice";
 import {
   defaultLanguageCode,
   languages,

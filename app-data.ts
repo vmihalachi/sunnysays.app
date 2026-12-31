@@ -1,5 +1,6 @@
-import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
-import { dirname, join, relative, resolve } from "node:path";
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { dirname, join, resolve } from "node:path";
+import { snapshotVoices } from "@laching/landing";
 
 /**
  * What the page takes from the app: Sunny's lines from its String Catalog and their recordings from its
@@ -19,7 +20,7 @@ export function appData(options: { landingRoot: string; keys: string[]; clipIds:
   if (existsSync(catalogPath)) {
     const voiced = existsSync(join(voiceSource, "manifest.json"));
     snapshotLines(catalogPath, voiced ? [...keys, ...voiceNameKeys(voiceSource)] : keys, linesPath);
-    if (voiced) snapshotVoices(voiceSource, clipIds, voiceDir);
+    if (voiced) snapshotVoices({ source: voiceSource, out: voiceDir, clipIds });
   } else if (!existsSync(linesPath)) {
     throw new Error(`No ${linesPath}: build once inside the sunnysays app repository to write it.`);
   }
@@ -65,33 +66,4 @@ function voiceNameKeys(source: string): string[] {
     Object.keys(entry.voices),
   );
   return [...new Set(voices)].sort().map((voice) => `voice.${voice}`);
-}
-
-/** The voice manifest cut to the clips the page plays, and those clips (stale ones removed). */
-function snapshotVoices(source: string, clipIds: string[], out: string) {
-  const manifest = JSON.parse(readFileSync(join(source, "manifest.json"), "utf8"));
-  const wanted = new Set<string>(["manifest.json"]);
-  for (const [language, entry] of Object.entries<any>(manifest.languages)) {
-    for (const [voice, recorded] of Object.entries<any>(entry.voices)) {
-      recorded.clips = Object.fromEntries(
-        clipIds.filter((id) => recorded.clips[id]).map((id) => [id, recorded.clips[id]]),
-      );
-      for (const id of Object.keys(recorded.clips)) {
-        const file = `${language}/${voice}/${id}.m4a`;
-        wanted.add(file);
-        writeIfChanged(join(out, file), readFileSync(join(source, file)));
-      }
-    }
-  }
-  writeIfChanged(join(out, "manifest.json"), JSON.stringify(manifest, null, 2) + "\n");
-  for (const file of filesIn(out)) {
-    if (!wanted.has(relative(out, file))) rmSync(file);
-  }
-}
-
-function filesIn(dir: string): string[] {
-  if (!existsSync(dir)) return [];
-  return readdirSync(dir, { withFileTypes: true }).flatMap((entry) =>
-    entry.isDirectory() ? filesIn(join(dir, entry.name)) : [join(dir, entry.name)],
-  );
 }
