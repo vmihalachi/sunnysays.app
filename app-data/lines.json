@@ -92,7 +92,7 @@
   "phrase.general-clouds": {
     "de": "Ich habe über Wolken nachgedacht. Noch kein Ergebnis.",
     "en": "I've been thinking about clouds. No conclusions yet.",
-    "es": "He estado pensando en las nubes. Todavía no he sacado conclusiones.",
+    "es": "Llevo un rato pensando en las nubes. Todavía no hay conclusiones.",
     "fr": "J'ai réfléchi aux nuages. Pas de conclusion pour l'instant.",
     "it": "Ho pensato alle nuvole. Nessuna conclusione, per ora.",
     "pt-BR": "Andei pensando em nuvens. Nenhuma conclusão ainda.",
@@ -128,7 +128,7 @@
   "phrase.general-good-day": {
     "de": "Ich habe beschlossen, dass heute ein guter Tag ist. Ohne Grund.",
     "en": "I've decided today is a good day. No reason.",
-    "es": "He decidido que hoy es un buen día. Porque sí.",
+    "es": "Decidí que hoy es un buen día. Porque sí.",
     "fr": "J'ai décidé qu'aujourd'hui serait une bonne journée. Comme ça.",
     "it": "Ho deciso che oggi è una bella giornata. Senza motivo.",
     "pt-BR": "Decidi que hoje é um bom dia. Sem motivo.",
@@ -159,7 +159,7 @@
     "fr": "Mode sombre ! Je vais briller un peu pour toi.",
     "it": "Modalità scura! Brillo un pochino per te.",
     "pt-BR": "Modo escuro! Vou brilhar um pouquinho para você.",
-    "ro": "Mod întunecat! Strălucesc puțin pentru tine."
+    "ro": "Modul întunecat! Strălucesc puțin pentru tine."
   },
   "phrase.night-stars": {
     "de": "Sterne sind Sonnen, die lange aufgeblieben sind.",
