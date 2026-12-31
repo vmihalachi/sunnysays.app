@@ -118,7 +118,7 @@
   },
   "promise": {
     "title": "Gratis, y no envía nada a nadie.",
-    "network": "Sin internet",
-    "body": "Todo es gratis. Hacerte mecenas o dejar una propina, desde el App Store o Microsoft Store, no desbloquea nada: es solo un gracias."
+    "network": "Sin red",
+    "body": "Todas las funciones son gratis. Puedes hacerte mecenas o dejar una propina desde el App Store o Microsoft Store. Eso no desbloquea nada. Es solo una forma de dar las gracias."
   }
 }

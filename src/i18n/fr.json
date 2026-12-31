@@ -77,7 +77,7 @@
     "shushed": "(chut)",
     "rules": {
       "start": "Appuie où tu veux ci-dessous. Sunny suit les mêmes règles que sur ton ordinateur.",
-      "poke": "Appuie quand tu veux. Sur ton ordinateur, il parle aussi tout seul, environ une fois par heure.",
+      "poke": "Appuie quand tu veux. Sur ton ordinateur, Sunny parle aussi sans que tu cliques, environ une fois par heure.",
       "polite": "Pas maintenant : il sait se tenir.",
       "shushedPoke": "Il fait silence. Appuie sur « Réveille-toi » pour l'entendre de nouveau.",
       "shh": "Chut : pour une heure, le reste de la journée ou jusqu'à nouvel ordre.",
@@ -119,6 +119,6 @@
   "promise": {
     "title": "Gratuit, et il n'envoie rien à personne.",
     "network": "Pas de réseau",
-    "body": "Tout est gratuit. Devenir Soutien ou laisser un pourboire, via l'App Store ou le Microsoft Store, ne débloque rien : c'est juste un merci."
+    "body": "Toutes les fonctionnalités sont gratuites. Tu peux devenir Soutien ou laisser un pourboire via l'App Store ou le Microsoft Store. Ça ne débloque rien : c'est juste une façon de dire merci."
   }
 }

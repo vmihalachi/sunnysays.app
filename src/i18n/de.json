@@ -85,7 +85,7 @@
       "wakeQuiet": "Wach, aber noch mucksmäuschenstill.",
       "callCut": "Ein Anruf beginnt, und Sunny verstummt mitten im Wort.",
       "call": "Im Anruf kein Mucks.",
-      "callOver": "Anruf vorbei: ein leiser Satz, dann alles wie immer.",
+      "callOver": "Anruf vorbei. Ein ruhiger Satz, dann alles wie immer.",
       "callOverQuiet": "Anruf vorbei. Sunny bleibt trotzdem still.",
       "full": "Vollbild: Sunny wartet, bis du wieder da bist.",
       "fullOff": "Vollbild aus. Sunny ist deinen Folien nie ins Wort gefallen.",
@@ -96,7 +96,7 @@
       "batteryQuiet": "Akku fast leer: Sunny hat es gemerkt, sagt aber nichts.",
       "batteryOff": "Wieder am Strom.",
       "dark": "Dunkelmodus: Auch das merkt Sunny.",
-      "darkQuiet": "Dunkelmodus. Still und leise notiert.",
+      "darkQuiet": "Dunkelmodus. Sunny merkt es und bleibt still.",
       "darkOff": "Wieder hell.",
       "night": "Spät in der Nacht sagt Sunny das, ganz sanft. Die aktiven Zeiten legst du fest.",
       "nightQuiet": "Es ist spät. Sunny schweigt.",
@@ -119,6 +119,6 @@
   "promise": {
     "title": "Kostenlos, und Sunny telefoniert nie nach Hause.",
     "network": "Kein Netzwerk",
-    "body": "Alles ist kostenlos. Ob du Unterstützer wirst oder Trinkgeld gibst: Das läuft über den App Store oder den Microsoft Store, schaltet nichts frei und ist einfach ein Dankeschön."
+    "body": "Alle Funktionen sind kostenlos. Der Unterstützer-Kauf und Trinkgelder laufen über den App Store oder den Microsoft Store. Beides schaltet nichts frei und ist einfach ein Dankeschön."
   }
 }
