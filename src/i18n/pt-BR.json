@@ -23,9 +23,9 @@
     "ariaLabel": "Principal",
     "wordmark": "sunnysays",
     "wordmarkAria": "sunnysays, voltar ao topo",
-    "try": "Experimente",
+    "try": "Experimentar",
     "privacy": "Privacidade",
-    "cta": "Adote Sunny",
+    "cta": "Adotar Sunny",
     "languageLabel": "Idioma",
     "themeLabel": "Aparência"
   },
@@ -112,13 +112,13 @@
     "battery": "A bateria cair para 8%",
     "dark": "Ligar o modo escuro",
     "night": "Passar das 2 da manhã",
-    "callWindow": "Reunião da equipe",
+    "callWindow": "Chamada da equipe",
     "presenting": "Apresentando · tela cheia",
     "locked": "Bloqueado"
   },
   "promise": {
     "title": "Grátis, e não manda nada para ninguém.",
     "network": "Sem rede",
-    "body": "Tudo é grátis. O Apoiador e as gorjetas passam pela App Store ou pela Microsoft Store, não liberam nada e servem só para agradecer."
+    "body": "Todos os recursos são grátis. O Apoiador e as gorjetas passam pela App Store ou pela Microsoft Store, não liberam nada e servem só para agradecer."
   }
 }

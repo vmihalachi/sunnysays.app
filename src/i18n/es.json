@@ -3,17 +3,17 @@
     "lang": "es"
   },
   "meta": {
-    "title": "sunnysays: un pequeño girasol que vive en tu barra de menús o en la bandeja del sistema",
-    "description": "Sunny es un girasol en una maceta que vive en tu barra de menús o en la bandeja del sistema y dice algo más o menos una vez por hora. En silencio durante las llamadas. Sin red. Gratis.",
+    "title": "sunnysays: un pequeño girasol que vive en tu barra de menús o en el área de notificación",
+    "description": "Sunny es un girasol en una maceta que vive en tu barra de menús o en el área de notificación y dice algo más o menos una vez por hora. En silencio durante las llamadas. Sin red. Gratis.",
     "url": "https://sunnysays.app/es/",
     "ogTitle": "sunnysays: un pequeño girasol que habla",
-    "ogDescription": "Sunny vive en tu barra de menús o en la bandeja del sistema, dice algo de vez en cuando y se calla durante las llamadas. Gratis para Mac y Windows.",
+    "ogDescription": "Sunny vive en tu barra de menús o en el área de notificación, dice algo de vez en cuando y se calla durante las llamadas. Gratis para Mac y Windows.",
     "ogImageAlt": "Sunny, un girasol sonriente en una maceta de terracota, junto a un globo de diálogo."
   },
   "og": {
     "title1": "Un pequeño girasol",
     "title2": "que dice cosas.",
-    "subtitle": "Vive en tu barra de menús o en la bandeja del sistema. En silencio durante las llamadas."
+    "subtitle": "Vive en tu barra de menús o en el área de notificación. En silencio durante las llamadas."
   },
   "a11y": {
     "skipLink": "Saltar al contenido",
@@ -38,7 +38,7 @@
   },
   "hero": {
     "title": "Un pequeño girasol que dice cosas.",
-    "lede": "Vive en tu barra de menús o en la bandeja del sistema, suelta alguna frase de vez en cuando y sabe cuándo callarse. Pasa un día con él aquí abajo.",
+    "lede": "Vive en tu barra de menús o en el área de notificación, suelta alguna frase de vez en cuando y sabe cuándo callarse. Pasa un día con él aquí abajo.",
     "say": "Decir algo",
     "shh": "Shh",
     "wake": "Despertar",
@@ -118,7 +118,7 @@
   },
   "promise": {
     "title": "Gratis, y no envía nada a nadie.",
-    "network": "Sin internet",
-    "body": "Todo es gratis. Hacerte mecenas o dejar una propina, desde el App Store o Microsoft Store, no desbloquea nada: es solo un gracias."
+    "network": "Sin red",
+    "body": "Todas las funciones son gratis. Puedes hacerte mecenas o dejar una propina desde el App Store o Microsoft Store. Eso no desbloquea nada. Es solo una forma de dar las gracias."
   }
 }

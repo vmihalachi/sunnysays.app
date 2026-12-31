@@ -88,8 +88,8 @@
       "callOver": "Chiamata finita: una frase sottovoce, poi tutto torna come prima.",
       "callOverQuiet": "Chiamata finita, ma per ora resta in silenzio.",
       "full": "Schermo intero: aspetta che tu abbia finito.",
-      "fullOff": "Niente più schermo intero. E non ha mai parlato sopra le tue slide.",
-      "away": "Scrivania vuota o schermo bloccato: non parla al muro.",
+      "fullOff": "Niente più schermo intero. E durante la presentazione non ha fiatato.",
+      "away": "Ti allontani o lo schermo è bloccato: Sunny non parla al muro.",
       "back": "Eccoti di nuovo. Una frase, poi ti lascia lavorare.",
       "backQuiet": "Eccoti di nuovo, ma per ora resta in silenzio.",
       "battery": "Nota le piccole cose, come la batteria quasi scarica.",
@@ -104,7 +104,7 @@
     }
   },
   "desk": {
-    "ariaLabel": "Un piccolo schermo di Mac con il pannello di Sunny aperto dalla barra dei menu",
+    "ariaLabel": "Lo schermo di un Mac in miniatura con il pannello di Sunny aperto dalla barra dei menu",
     "toggles": "E se…",
     "call": "Entri in chiamata",
     "full": "Vai a schermo intero",
@@ -119,6 +119,6 @@
   "promise": {
     "title": "Gratis, e non manda niente a nessuno.",
     "network": "Niente internet",
-    "body": "È tutto gratis. Diventare Sostenitore o lasciare una mancia, dall'App Store o dal Microsoft Store, non sblocca niente: è solo un grazie."
+    "body": "Tutte le funzioni sono gratis. Dall'App Store o dal Microsoft Store puoi unirti ai Sostenitori o lasciare una mancia. Non sblocchi nulla: è solo un modo per dire grazie."
   }
 }

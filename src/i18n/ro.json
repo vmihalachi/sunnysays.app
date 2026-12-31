@@ -42,7 +42,7 @@
     "say": "Spune ceva",
     "shh": "Șșt",
     "wake": "Trezește-te",
-    "clickMe": "Apasă pe mine!",
+    "clickMe": "Fă clic pe mine!",
     "voiceLabel": "Vocea lui Sunny"
   },
   "get": {
@@ -81,16 +81,16 @@
       "polite": "Nu acum: n-ar fi frumos.",
       "shushedPoke": "Tace mâlc. Apasă Trezește-te ca să-l auzi din nou.",
       "shh": "Șșt: timp de o oră, tot restul zilei sau până spui tu.",
-      "wake": "Se trezește și zice o vorbă.",
+      "wake": "Se trezește și spune o replică.",
       "wakeQuiet": "S-a trezit, dar tot tace.",
       "callCut": "A început un apel: s-a oprit la jumătatea vorbei.",
       "call": "Cât ești în apel, nu scoate o vorbă.",
-      "callOver": "Gata apelul: o vorbă spusă încet, apoi totul ca înainte.",
+      "callOver": "Gata apelul: o replică spusă încet, apoi totul ca înainte.",
       "callOverQuiet": "Gata apelul. Dar tot tace.",
       "full": "Ecran complet: așteaptă să revii.",
       "fullOff": "Gata cu ecranul complet. N-a vorbit nicio clipă peste prezentarea ta.",
       "away": "Birou gol sau ecran blocat: nu vorbește cu pereții.",
-      "back": "Bine ai revenit. O vorbă și te lasă să lucrezi.",
+      "back": "Bine ai revenit. O replică și te lasă să lucrezi.",
       "backQuiet": "Bine ai revenit, dar tot tace.",
       "battery": "Observă și mărunțișurile, cum ar fi bateria pe terminate.",
       "batteryQuiet": "A văzut bateria, dar nu comentează.",
@@ -119,6 +119,6 @@
   "promise": {
     "title": "Gratuit și nu trimite nimic nimănui.",
     "network": "Fără internet",
-    "body": "Toate funcțiile sunt gratuite. Să devii Susținător sau să lași un bacșiș, prin App Store sau Microsoft Store, nu deblochează nimic: e doar un mulțumesc."
+    "body": "Toate funcțiile sunt gratuite. Prin App Store sau Microsoft Store poți alege „Susținător” sau poți lăsa un bacșiș. Nu deblochezi nimic: e doar un mulțumesc."
   }
 }
